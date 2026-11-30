@@ -5,8 +5,6 @@ import numpy as np
 
 import xtrack as xt
 
-from xingKnobs import *
-
 parser = argparse.ArgumentParser()
 parser.add_argument(
     "isthick",
@@ -49,6 +47,24 @@ parser.add_argument(
     type=str,
     default=150, 
     help="value of beta* in cm in LHCb"
+)
+parser.add_argument(
+    "--on_x2v",
+    type=float,
+    default=None,
+    help="vertical crossing angle knob in IP2"
+)
+parser.add_argument(
+    "--on_x8h",
+    type=float,
+    default=None,
+    help="horizontal crossing angle knob in IP8"
+)
+parser.add_argument(
+    "--on_x8v",
+    type=float,
+    default=None,
+    help="vertical crossing angle knob in IP8"
 )
 parser.add_argument(
     "--on_sep2h",
@@ -362,7 +378,7 @@ def main():
     print("Loaded settings:", settings_url)
 
     # IP2 and 8 custom separation
-    for nn in ["on_sep2h", "on_sep2v", "on_sep8h", "on_sep8v"]:
+    for nn in ["on_x2v", "on_x8h", "on_x8v", "on_sep2h", "on_sep2v", "on_sep8h", "on_sep8v"]:
         if getattr(args, nn) is None:
             continue
         lhc[nn] = getattr(args, nn)
