@@ -1,0 +1,234 @@
+ramp:
+  0:
+    t: 0
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/ramp/ramp_A600cmC600cmA10mL10m_0.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/ramp/0/settings.madx
+  1:
+    t: 75
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/ramp/ramp_A600cmC600cmA10mL10m_1.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/ramp/75/settings.madx
+  2:
+    t: 150
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/ramp/ramp_A600cmC600cmA10mL10m_2.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/ramp/150/settings.madx
+  3:
+    t: 225
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/ramp/ramp_A600cmC600cmA10mL10m_3.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/ramp/225/settings.madx
+  4:
+    t: 300
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/ramp/ramp_A591cmC591cmA10mL10m_4.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/ramp/300/settings.madx
+  5:
+    t: 375
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/ramp/ramp_A563cmC563cmA10mL853cm_5.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/ramp/375/settings.madx
+  6:
+    t: 450
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/ramp/ramp_A517cmC517cmA10mL706cm_6.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/ramp/450/settings.madx
+  7:
+    t: 525
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/ramp/ramp_A458cmC458cmA10mL558cm_7.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/ramp/525/settings.madx
+  8:
+    t: 600
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/ramp/ramp_A401cmC401cmA10mL452cm_8.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/ramp/600/settings.madx
+  9:
+    t: 675
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/ramp/ramp_A347cmC347cmA10mL373cm_9.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/ramp/675/settings.madx
+  10:
+    t: 750
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/ramp/ramp_A298cmC298cmA10mL312cm_10.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/ramp/750/settings.madx
+  11:
+    t: 825
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/ramp/ramp_A252cmC252cmA10mL266cm_11.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/ramp/825/settings.madx
+  12:
+    t: 900
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/ramp/ramp_A209cmC209cmA10mL229cm_12.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/ramp/900/settings.madx
+  13:
+    t: 975
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/ramp/ramp_A172cmC172cmA10mL199cm_13.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/ramp/975/settings.madx
+  14:
+    t: 1050
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/ramp/ramp_A139cmC139cmA10mL176cm_14.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/ramp/1050/settings.madx
+  15:
+    t: 1125
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/ramp/ramp_A116cmC116cmA10mL161cm_15.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/ramp/1125/settings.madx
+  16:
+    t: 1200
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/ramp/ramp_A104cmC104cmA10mL153cm_16.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/ramp/1200/settings.madx
+  17:
+    t: 1275
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/ramp/ramp_A100cmC100cmA10mL150cm_17.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/ramp/1275/settings.madx
+collapse:
+  0:
+    t: 0
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/collapse/collapse_A100cmC100cmA10mL150cm_0.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/collapse/0/settings.madx
+  1:
+    t: 12
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/collapse/collapse_A100cmC100cmA10mL150cm_0.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/collapse/12/settings.madx
+  2:
+    t: 24
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/collapse/collapse_A100cmC100cmA10mL150cm_0.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/collapse/24/settings.madx
+  3:
+    t: 36
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/collapse/collapse_A100cmC100cmA10mL150cm_0.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/collapse/36/settings.madx
+  4:
+    t: 48
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/collapse/collapse_A100cmC100cmA10mL150cm_0.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/collapse/48/settings.madx
+  5:
+    t: 60
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/collapse/collapse_A100cmC100cmA10mL150cm_0.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/collapse/60/settings.madx
+lumiramp:
+  0:
+    t: 0
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/lumiramp/lumiramp_A100cmC100cmA10mL150cm_0.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/lumiramp/0/settings.madx
+  1:
+    t: 200
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/lumiramp/lumiramp_A98cmC98cmA10mL150cm_1.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/lumiramp/200/settings.madx
+  2:
+    t: 400
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/lumiramp/lumiramp_A92cmC92cmA10mL150cm_2.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/lumiramp/400/settings.madx
+  3:
+    t: 600
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/lumiramp/lumiramp_A84cmC84cmA10mL150cm_3.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/lumiramp/600/settings.madx
+  4:
+    t: 800
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/lumiramp/lumiramp_A77cmC77cmA10mL150cm_4.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/lumiramp/800/settings.madx
+  5:
+    t: 1000
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/lumiramp/lumiramp_A69cmC69cmA10mL150cm_5.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/lumiramp/1000/settings.madx
+  6:
+    t: 1200
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/lumiramp/lumiramp_A62cmC62cmA10mL150cm_6.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/lumiramp/1200/settings.madx
+levelling:
+  0:
+    t: 0
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/levelling/levelling_A62cmC62cmA10mL150cm_0.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/levelling/0/settings.madx
+  1:
+    t: 1500
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/levelling/levelling_A56cmC56cmA10mL150cm_1.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/levelling/1500/settings.madx
+  2:
+    t: 3000
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/levelling/levelling_A51cmC51cmA10mL150cm_2.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/levelling/3000/settings.madx
+  3:
+    t: 4500
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/levelling/levelling_A50cmC50cmA10mL150cm_3.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/levelling/4500/settings.madx
+  4:
+    t: 6000
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/levelling/levelling_A50cmC50cmA10mL150cm_4.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/levelling/6000/settings.madx
+  5:
+    t: 7500
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/levelling/levelling_A41cmC41cmA10mL150cm_5.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/levelling/7500/settings.madx
+  6:
+    t: 9000
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/levelling/levelling_A34cmC34cmA10mL150cm_6.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/levelling/9000/settings.madx
+  7:
+    t: 10500
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/levelling/levelling_A29cmC29cmA10mL150cm_7.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/levelling/10500/settings.madx
+  8:
+    t: 12000
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/levelling/levelling_A26cmC26cmA10mL150cm_8.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/levelling/12000/settings.madx
+  9:
+    t: 13500
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/levelling/levelling_A23cmC23cmA10mL150cm_9.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/levelling/13500/settings.madx
+  10:
+    t: 15000
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/levelling/levelling_A21cmC21cmA10mL150cm_10.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/levelling/15000/settings.madx
+  11:
+    t: 16500
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/levelling/levelling_A19cmC19cmA10mL150cm_11.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/levelling/16500/settings.madx
+  12:
+    t: 18000
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/levelling/levelling_A17cmC17cmA10mL150cm_12.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/levelling/18000/settings.madx
+  13:
+    t: 19500
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/levelling/levelling_A16cmC16cmA10mL150cm_13.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/levelling/19500/settings.madx
+  14:
+    t: 21000
+    line: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/xsuite/lhc.json
+    optics: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/strengths/cycle_round_v0/levelling/levelling_A15cmC15cmA10mL150cm_14.madx
+    settings: https://acc-models.web.cern.ch/acc-models/lhc/vhl19.9/scenarios/cycle/pp/levelling/21000/settings.madx
