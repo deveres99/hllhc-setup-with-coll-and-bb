@@ -58,11 +58,11 @@ emittance:
 
 collimators:
   b1:
-    tclpx.4r1.b1:       { <<: *TCLP, gap: 37.11  }
-    tcl.5r1.b1:         { <<: *TCLP, gap: 38.68, material: CFC }
+    tclpx.4r1.b1:       { <<: *TCLP, gap: 37.11, assembly: 'hilumi_TCLX'  }
+    tcl.5r1.b1:         { <<: *TCLP, gap: 38.68 }
     tcl.6r1.b1:         { <<: *TCLP, gap: 39.88  }
-    tctph.4l2.b1:       { <<: *TCT2, gap: 43.82,   angle:   0, assembly: 'lhc_tctph'     }
-    tctpv.4l2.b1:       { <<: *TCT2, gap: 43.70,   angle:  90, assembly: 'lhc_tctpv'     }
+    tctph.4l2.b1:       { <<: *TCT2, gap: 43.82,   angle:   0    }
+    tctpv.4l2.b1:       { <<: *TCT2, gap: 43.70,   angle:  90     }
     tdisa.a4l2.b1:      { <<: *TDI                    , jaw: 0.0145, }
     tdisb.a4l2.b1:      { <<: *TDI                    , jaw: 0.0145, }
     tdisc.a4l2.b1:      { <<: *TDI                    , jaw: 0.0145, }
@@ -78,12 +78,12 @@ collimators:
     tcla.b5r3.b1:       { <<: *TCLA3,  angle:   0     }
     tcla.6r3.b1:        { <<: *TCLA3,  angle:   0     }
     tcla.7r3.b1:        { <<: *TCLA3,  angle:   0     }
-    tctph.6l5.b1:       { <<: *TCT15, gap: 21.78,  angle:   0, assembly: 'hilumi_TCTH'     }
-    tctpv.6l5.b1:       { <<: *TCT15, gap: 29.86,  angle:  90, assembly: 'hilumi_TCTV'     }
-    tctpxh.4l5.b1:      { <<: *TCT15, gap: 25.73,  angle:   0, assembly: 'hilumi_TCTPXH'     }
+    tctph.6l5.b1:       { <<: *TCT15, gap: 21.78,  angle:   0, assembly: 'hilumi_TCTx'     }
+    tctpv.6l5.b1:       { <<: *TCT15, gap: 29.86,  angle:  90, assembly: 'hilumi_TCTy'     }
+    tctpxh.4l5.b1:      { <<: *TCT15, gap: 25.73,  angle:   0, assembly: 'hilumi_TCTPX'     }
     tctpxv.4l5.b1:      { <<: *TCT15, gap: 27.16,  angle:  90, assembly: 'hilumi_TCTPXV'     }  
-    tclpx.4r5.b1:         { <<: *TCLP, gap: 37.09 }
-    tcl.5r5.b1:         { <<: *TCLP, gap: 38.69, material: CFC }
+    tclpx.4r5.b1:         { <<: *TCLP, gap: 37.09, assembly: 'hilumi_TCLX'   }
+    tcl.5r5.b1:         { <<: *TCLP, gap: 38.69 }
     tcl.6r5.b1:         { <<: *TCLP, gap: 39.66 }
     tcdqa.a4r6.b1:      { <<: *TCDQ,   assembly: 'lhc_tcdqnaa'                   }
     tcdqa.c4r6.b1:      { <<: *TCDQ,   assembly: 'lhc_tcdqnac'                   }
@@ -95,20 +95,20 @@ collimators:
     tcsg.a6l7.b1:       { <<: *TCSG7,  angle: 141.1   }
     tcpcv.a6l7.b1:      { <<: *CRY7,   angle:  90,    bend: 85.10,  xdim: 5.0e-3,  ydim: 30.0e-3,  assembly: 'hilumi_TCPCVB1'  }
     #tcspm.b5l7.b1:       { <<: *TCSG7,  angle: 143.5, material: CuGR   }
-    tcsg.b5l7.b1:       { <<: *TCSG7,  angle: 143.5, material: Be   }
+    tcsg.b5l7.b1:       { <<: *TCSG7,  angle: 143.5, material: Be, assembly: 'hilumi_CSPGRC'   }
     tcsg.a5l7.b1:       { <<: *TCSG7,  angle:  40.7   }
     tcsg.d4l7.b1:       { <<: *TCSG7,  angle:  90,    material: MoGR,  assembly: 'hilumi_tcspm'  }
     tcpch.a4l7.b1:      { <<: *CRY7,   angle:   0,    bend: 61.54,  xdim: 2.0e-3,  ydim: 50.0e-3,  assembly: 'hilumi_TCPCHB1'  }
     #tcsg.b4l7.b1:       { <<: *TCSG7, gap: 88.5,   angle:   0,    active: false   }
     tcspm.b4l7.b1:      { <<: *TCSG7,  angle:   0,    material: MoGR,  assembly: 'hilumi_tcspm'  }
     #tcspm.a4l7.b1:       { <<: *TCSG7,  angle: 134.6, material: CuGR   }
-    tcsg.a4l7.b1:       { <<: *TCSG7,  angle: 134.6, material: Be   }
+    tcsg.a4l7.b1:       { <<: *TCSG7,  angle: 134.6, material: Be, assembly: 'hilumi_CSPGRC'      }
     #tcspm.a4r7.b1:       { <<: *TCSG7,  angle:  46.3, material: CuGR   }
-    tcsg.a4r7.b1:       { <<: *TCSG7,  angle:  46.3, material: Be   }
+    tcsg.a4r7.b1:       { <<: *TCSG7,  angle:  46.3, material: Be, assembly: 'hilumi_CSPGRC'      }
     #tcspm.b5r7.b1:       { <<: *TCSG7,  angle: 141.5, material: CuGR   }
-    tcsg.b5r7.b1:       { <<: *TCSG7,  angle: 141.5, material: Be   }
+    tcsg.b5r7.b1:       { <<: *TCSG7,  angle: 141.5, material: Be, assembly: 'hilumi_CSPGRC'      }
     #tcspm.d5r7.b1:       { <<: *TCSG7,  angle:  51.4, material: CuGR   }
-    tcsg.d5r7.b1:       { <<: *TCSG7,  angle:  51.4, material: Be   }
+    tcsg.d5r7.b1:       { <<: *TCSG7,  angle:  51.4, material: Be, assembly: 'hilumi_CSPGRC'      }
     #tcsg.e5r7.b1:       { <<: *TCSG7, gap: 77.9,   angle: 130.5,  active: false   }
     tcspm.e5r7.b1:      { <<: *TCSG7,  angle: 130.5,  material: MoGR,  assembly: 'hilumi_tcspm'  }
     #tcsg.6r7.b1:        { <<: *TCSG7, gap: 60.0,   angle:   0.5,  active: false   }
@@ -120,12 +120,12 @@ collimators:
     tcla.a7r7.b1:       { <<: *TCLA7,  angle:   0     }
     tctph.4l8.b1:       { <<: *TCT8, gap: 17.68,   angle:   0     }
     tctpv.4l8.b1:       { <<: *TCT8, gap: 17.68,   angle:  90     }
-    tctph.6l1.b1:       { <<: *TCT15, gap: 21.75,  angle:   0     }
-    tctpv.6l1.b1:       { <<: *TCT15, gap: 29.89,  angle:  90     }
-    tctpxh.4l1.b1:       { <<: *TCT15, gap: 25.74,  angle:   0     }
-    tctpxv.4l1.b1:       { <<: *TCT15, gap: 27.15,  angle:  90     }    
+    tctph.6l1.b1:       { <<: *TCT15, gap: 21.75,  angle:   0, assembly: 'hilumi_TCTx'     }
+    tctpv.6l1.b1:       { <<: *TCT15, gap: 29.89,  angle:  90, assembly: 'hilumi_TCTy'     }
+    tctpxh.4l1.b1:       { <<: *TCT15, gap: 25.74,  angle:   0 , assembly: 'hilumi_TCTPX'    }
+    tctpxv.4l1.b1:       { <<: *TCT15, gap: 27.15,  angle:  90 , assembly: 'hilumi_TCTPXV'    }    
   b2:
-    tclpx.4l1.b2:         { <<: *TCLP, gap: 37.10 }
+    tclpx.4l1.b2:       { <<: *TCLP, gap: 37.10, assembly: 'hilumi_TCLX' }
     tcl.5l1.b2:         { <<: *TCLP, gap: 38.68 , material: CFC }
     tcl.6l1.b2:         { <<: *TCLP, gap: 39.71 }
     tctph.4r8.b2:       { <<: *TCT8, gap: 17.79,   angle:   0     }
@@ -141,7 +141,7 @@ collimators:
     tcsg.a6r7.b2:       { <<: *TCSG7,  angle: 141.1   }
     tcpcv.a6r7.b2:      { <<: *CRY7,   angle:  90,    bend: 74.88,  xdim: 5.0e-3,  ydim: 30.0e-3,  assembly: 'hilumi_TCPCVB2'  }
     #tcspm.b5r7.b2:       { <<: *TCSG7,  angle: 143.5, material: CuGR   }
-    tcsg.b5r7.b2:       { <<: *TCSG7,  angle: 143.5, material: Be   }
+    tcsg.b5r7.b2:       { <<: *TCSG7,  angle: 143.5, material: Be, assembly: 'hilumi_CSPGRC'   }
     tcsg.a5r7.b2:       { <<: *TCSG7,  angle:  40.7   }
     tcpch.a5r7.b2:      { <<: *CRY7,   angle:   0,    bend: 80.00,  xdim: 2.0e-3,  ydim: 50.0e-3,  miscut: -14.324e-3,  assembly: 'hilumi_TCPCHB2'  }
     tcsg.d4r7.b2:       { <<: *TCSG7,  angle:  90,    material: MoGR,  assembly: 'hilumi_tcspm'  }
@@ -149,13 +149,13 @@ collimators:
     #tcsg.b4r7.b2:       { <<: *TCSG7, gap: 85.0,   angle:   0,    active: false   }
     tcspm.b4r7.b2:      { <<: *TCSG7,  angle:   0,    material: MoGR,  assembly: 'hilumi_tcspm'  }
     #tcspm.a4r7.b2:       { <<: *TCSG7,  angle: 134.6, material: CuGR   }
-    tcsg.a4r7.b2:       { <<: *TCSG7,  angle: 134.6, material: Be   }
+    tcsg.a4r7.b2:       { <<: *TCSG7,  angle: 134.6, material: Be, assembly: 'hilumi_CSPGRC'   }
     #tcspm.a4l7.b2:       { <<: *TCSG7,  angle:  46.3, material: CuGR   }
-    tcsg.a4l7.b2:       { <<: *TCSG7,  angle:  46.3, material: Be   }
+    tcsg.a4l7.b2:       { <<: *TCSG7,  angle:  46.3, material: Be, assembly: 'hilumi_CSPGRC'   }
     #tcspm.b5l7.b2:       { <<: *TCSG7,  angle: 141.5, material: CuGR   }
-    tcsg.b5l7.b2:       { <<: *TCSG7,  angle: 141.5, material: Be   }
+    tcsg.b5l7.b2:       { <<: *TCSG7,  angle: 141.5, material: Be, assembly: 'hilumi_CSPGRC'   }
     #tcspm.d5l7.b2:       { <<: *TCSG7,  angle:  51.4, material: CuGR   }
-    tcsg.d5l7.b2:       { <<: *TCSG7,  angle:  51.4, material: Be   }
+    tcsg.d5l7.b2:       { <<: *TCSG7,  angle:  51.4, material: Be, assembly: 'hilumi_CSPGRC'   }
     #tcsg.e5l7.b2:       { <<: *TCSG7, gap: 77.9,   angle: 130.5,  active: false   }
     tcspm.e5l7.b2:      { <<: *TCSG7,  angle: 130.5,  material: MoGR,  assembly: 'hilumi_tcspm'  }
     #tcsg.6l7.b2:        { <<: *TCSG7, gap: 60.0,   angle:   0.5,  active: false   }
@@ -171,10 +171,10 @@ collimators:
     tcsp.a4l6.b2:       { <<: *TCSP                   }
     tctph.6r5.b2:       { <<: *TCT15, gap: 21.76,  angle:   0     }
     tctpv.6r5.b2:       { <<: *TCT15, gap: 29.81,  angle:  90     }
-    tctpxh.4r5.b2:       { <<: *TCT15, gap: 25.78,  angle:   0     }
-    tctpxv.4r5.b2:       { <<: *TCT15, gap: 27.16,  angle:  90     }   
-    tclpx.4l5.b2:         { <<: *TCLP, gap: 37.16,}
-    tcl.5l5.b2:         { <<: *TCLP, gap: 38.70, material: CFC }
+    tctpxh.4r5.b2:      { <<: *TCT15, gap: 25.78,  angle:   0     }
+    tctpxv.4r5.b2:      { <<: *TCT15, gap: 27.16,  angle:  90     }   
+    tclpx.4l5.b2:       { <<: *TCLP, gap: 37.16, assembly: 'hilumi_TCLX'  }
+    tcl.5l5.b2:         { <<: *TCLP, gap: 38.70}
     tcl.6l5.b2:         { <<: *TCLP, gap: 39.92}
     tcp.6r3.b2:         { <<: *TCP3,   angle:   0     }
     tcsg.5r3.b2:        { <<: *TCSG3,  angle:   0     }
@@ -188,7 +188,7 @@ collimators:
     tctph.4r2.b2:       { <<: *TCT2, gap: 43.81,   angle:   0     }
     tctpv.4r2.b2:       { <<: *TCT2, gap: 43.79,   angle:  90     }
     tcld.a11l2.b2:      { <<: *TCLD                   , jaw: 0.0127, }
-    tctph.6r1.b2:       { <<: *TCT15, gap: 21.85,  angle:   0     }
-    tctpv.6r1.b2:       { <<: *TCT15, gap: 29.70,  angle:  90     }
-    tctpxh.4r1.b2:       { <<: *TCT15, gap: 25.74,  angle:   0     }
-    tctpxv.4r1.b2:       { <<: *TCT15, gap: 27.16,  angle:  90     }   
+    tctph.6r1.b2:       { <<: *TCT15, gap: 21.85,  angle:   0, assembly: 'hilumi_TCTx'     }
+    tctpv.6r1.b2:       { <<: *TCT15, gap: 29.70,  angle:  90, assembly: 'hilumi_TCTy'     }
+    tctpxh.4r1.b2:       { <<: *TCT15, gap: 25.74,  angle:   0, assembly: 'hilumi_TCTPX'     }
+    tctpxv.4r1.b2:       { <<: *TCT15, gap: 27.16,  angle:  90, assembly: 'hilumi_TCTPXV'     }   

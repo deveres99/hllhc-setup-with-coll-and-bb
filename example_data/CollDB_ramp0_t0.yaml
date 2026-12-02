@@ -61,8 +61,8 @@ collimators:
     tclpx.4r1.b1:       { <<: *TCLP, jaw: 0.035, assembly: 'hilumi_TCLX'  }
     tcl.5r1.b1:         { <<: *TCLP, jaw: 0.025 }
     tcl.6r1.b1:         { <<: *TCLP, jaw: 0.025  }
-    tctph.4l2.b1:       { <<: *TCT2,   angle:   0, assembly: 'lhc_tct'     }
-    tctpv.4l2.b1:       { <<: *TCT2,   angle:  90, assembly: 'lhc_tct'     }
+    tctph.4l2.b1:       { <<: *TCT2,   angle:   0    }
+    tctpv.4l2.b1:       { <<: *TCT2,   angle:  90     }
     tdisa.a4l2.b1:      { <<: *TDI                    , jaw: 0.0145, }
     tdisb.a4l2.b1:      { <<: *TDI                    , jaw: 0.0145, }
     tdisc.a4l2.b1:      { <<: *TDI                    , jaw: 0.0145, }
@@ -82,7 +82,7 @@ collimators:
     tctpv.6l5.b1:       { <<: *TCT15,  angle:  90, assembly: 'hilumi_TCTy'     }
     tctpxh.4l5.b1:      { <<: *TCT15,  angle:   0, assembly: 'hilumi_TCTPX'     }
     tctpxv.4l5.b1:      { <<: *TCT15,  angle:  90, assembly: 'hilumi_TCTPXV'     }  
-    tclpx.4r5.b1:       { <<: *TCLP, jaw: 0.035, assembly: 'hilumi_TCLX' }
+    tclpx.4r5.b1:         { <<: *TCLP, jaw: 0.035, assembly: 'hilumi_TCLX'   }
     tcl.5r5.b1:         { <<: *TCLP, jaw: 0.025 }
     tcl.6r5.b1:         { <<: *TCLP, jaw: 0.025 }
     tcdqa.a4r6.b1:      { <<: *TCDQ,   assembly: 'lhc_tcdqnaa'                   }
@@ -171,9 +171,9 @@ collimators:
     tcsp.a4l6.b2:       { <<: *TCSP                   }
     tctph.6r5.b2:       { <<: *TCT15,  angle:   0     }
     tctpv.6r5.b2:       { <<: *TCT15,  angle:  90     }
-    tctpxh.4r5.b2:       { <<: *TCT15,  angle:   0     }
-    tctpxv.4r5.b2:       { <<: *TCT15,  angle:  90     }   
-    tclpx.4l5.b2:       { <<: *TCLP, jaw: 0.035, assembly: 'hilumi_TCLX'}
+    tctpxh.4r5.b2:      { <<: *TCT15,  angle:   0     }
+    tctpxv.4r5.b2:      { <<: *TCT15,  angle:  90     }   
+    tclpx.4l5.b2:       { <<: *TCLP, jaw: 0.035, assembly: 'hilumi_TCLX'  }
     tcl.5l5.b2:         { <<: *TCLP, jaw: 0.025}
     tcl.6l5.b2:         { <<: *TCLP, jaw: 0.025}
     tcp.6r3.b2:         { <<: *TCP3,   angle:   0     }

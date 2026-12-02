@@ -61,8 +61,8 @@ collimators:
     tclpx.4r1.b1:       { <<: *TCLP, assembly: 'hilumi_TCLX'  }
     tcl.5r1.b1:         { <<: *TCLP  }
     tcl.6r1.b1:         { <<: *TCLP  }
-    tctph.4l2.b1:       { <<: *TCT2,   angle:   0, assembly: 'lhc_tct'     }
-    tctpv.4l2.b1:       { <<: *TCT2,   angle:  90, assembly: 'lhc_tct'     }
+    tctph.4l2.b1:       { <<: *TCT2,   angle:   0    }
+    tctpv.4l2.b1:       { <<: *TCT2,   angle:  90     }
     tdisa.a4l2.b1:      { <<: *TDI                    , jaw: 0.0145, }
     tdisb.a4l2.b1:      { <<: *TDI                    , jaw: 0.0145, }
     tdisc.a4l2.b1:      { <<: *TDI                    , jaw: 0.0145, }
